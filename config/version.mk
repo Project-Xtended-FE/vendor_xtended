@@ -3,7 +3,7 @@ PRODUCT_VERSION_MINOR = 0
 
 # Increase EVO Version with each major release.
 XTENDED_VERSION := 3.0
-XTENDED_BUILD_TYPE ?= Alpha
+XTENDED_BUILD_TYPE ?= Beta
 
 # Internal version
 LINEAGE_VERSION := Project-Xtended-FE-$(shell date -u +%Y%m%d%H)-$(LINEAGE_BUILD)-$(XTENDED_VERSION)-$(XTENDED_BUILD_TYPE)
