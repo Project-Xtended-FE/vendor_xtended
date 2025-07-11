@@ -2,7 +2,7 @@ PRODUCT_VERSION_MAJOR = 16
 PRODUCT_VERSION_MINOR = 0
 
 # Increase EVO Version with each major release.
-XTENDED_VERSION := 3.0
+XTENDED_VERSION := 3.1
 XTENDED_BUILD_TYPE ?= Stable
 
 # Internal version
