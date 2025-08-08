@@ -2,8 +2,8 @@ PRODUCT_VERSION_MAJOR = 16
 PRODUCT_VERSION_MINOR = 0
 
 # Increase EVO Version with each major release.
-XTENDED_VERSION := 3.1
-XTENDED_BUILD_TYPE ?= Stable
+XTENDED_VERSION := 3.2
+XTENDED_BUILD_TYPE ?= Community
 
 # Internal version
 LINEAGE_VERSION := Project-Xtended-FE-$(LINEAGE_BUILD)-$(XTENDED_BUILD_TYPE)-$(XTENDED_VERSION)-$(XTENDED_PACKAGE_TYPE)-$(shell date -u +%Y%m%d%H)
